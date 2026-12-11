@@ -1,7 +1,7 @@
 {
   "dealership": "Regency Lexus",
-  "generated_at": "2026-11-18T22:17:28",
-  "vehicle_count": 317,
+  "generated_at": "2026-12-10T19:24:52",
+  "vehicle_count": 319,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1998,6 +1998,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2011 Acura RDXSH-AWD",
+      "vin": "5J8TB1H56BA802211",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/d6b7f3fee812.html",
+      "year": 2011,
+      "make": "Acura",
+      "model": "RDX",
+      "condition": "used",
+      "price": 14398.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2012 Toyota CamryHybrid LE",
       "vin": "4T1BD1FK2CU044943",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/cd33792d5d95.html",
@@ -2020,14 +2031,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Subaru Forester",
-      "vin": "JF2SJHTC1FH538583",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/637e22b10b29.html",
-      "year": 2015,
-      "make": "Subaru",
-      "model": "Forester",
+      "name": "2014 Toyota Venza",
+      "vin": "4T3BA3BBXEU060182",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/8abb275bf0d2.html",
+      "year": 2014,
+      "make": "Toyota",
+      "model": "Venza",
       "condition": "used",
-      "price": 17398.0,
+      "price": 11493.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Mitsubishi Rvr SE",
+      "vin": "4A4AH3AU6FE608853",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/85ae6ba6d3bb.html",
+      "year": 2015,
+      "make": "Mitsubishi",
+      "model": "RVR",
+      "condition": "used",
+      "price": 9493.0,
       "price_currency": "CAD"
     },
     {
@@ -2053,28 +2075,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Toyota RAV4",
-      "vin": "2T3JFREV3GW458343",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/babaf9be041a.html",
-      "year": 2016,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 19493.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Acura RDXBase",
-      "vin": "5J8TB4H73HL809214",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/ba9233669221.html",
-      "year": 2017,
-      "make": "Acura",
-      "model": "RDX",
-      "condition": "used",
-      "price": 20998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2017 Subaru Outback2.5i",
       "vin": "4S4BSDACXH3369215",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/64e5aaeb8a78.html",
@@ -2082,18 +2082,18 @@
       "make": "Subaru",
       "model": "Outback2.5i",
       "condition": "used",
-      "price": 17998.0,
+      "price": 16998.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Volkswagen BeetleSE",
-      "vin": "3VWJ17AT3HM624951",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/9446a43c34ba.html",
-      "year": 2017,
-      "make": "Volkswagen",
-      "model": "Beetle",
+      "name": "2018 Bentley Bentayga Onyx Edition",
+      "vin": "SJAAC2ZV2JC022590",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/82b6bead4152.html",
+      "year": 2018,
+      "make": "Bentley",
+      "model": "Bentayga Onyx Edition",
       "condition": "used",
-      "price": 18398.0,
+      "price": 90398.0,
       "price_currency": "CAD"
     },
     {
@@ -2108,6 +2108,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2018 Lexus Lexus NX",
+      "vin": "JTJBARBZ2J2168330",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/cb3ec022e9ff.html",
+      "year": 2018,
+      "make": "Lexus",
+      "model": "Lexus NX",
+      "condition": "used",
+      "price": 33493.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Lexus NX 300",
+      "vin": "JTJBARBZ4J2172251",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/bac9829ff523.html",
+      "year": 2018,
+      "make": "Lexus",
+      "model": "NX",
+      "condition": "used",
+      "price": 32398.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2018 Nissan MuranoPlatinum",
       "vin": "5N1AZ2MH0JN194714",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/99a0a0ac8a0b.html",
@@ -2115,7 +2137,7 @@
       "make": "Nissan",
       "model": "Murano",
       "condition": "used",
-      "price": 16998.0,
+      "price": 15998.0,
       "price_currency": "CAD"
     },
     {
@@ -2127,6 +2149,17 @@
       "model": "RAV4 Hybrid",
       "condition": "used",
       "price": 25493.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Nissan Pathfinder SL",
+      "vin": "5N1DR2MM0KC613345",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/572908cc65d1.html",
+      "year": 2019,
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "condition": "used",
+      "price": 24398.0,
       "price_currency": "CAD"
     },
     {
@@ -2170,51 +2203,51 @@
       "make": "Volvo",
       "model": "XC90",
       "condition": "used",
-      "price": 32493.0,
+      "price": 29388.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Lexus LX 570",
-      "vin": "JTJDY7AX2M4349817",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/4ad5cf85bc04.html",
+      "name": "2021 Audi A5 Sportback Progressiv",
+      "vin": "WAUFACF56MA027728",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/5dadc2ec6aa5.html",
       "year": 2021,
-      "make": "Lexus",
-      "model": "LX",
+      "make": "Audi",
+      "model": "A5",
       "condition": "used",
-      "price": 92998.0,
+      "price": 31398.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Toyota C-HR XLE Premium",
-      "vin": "JTNKHMBXXM1128597",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/bac762aef628.html",
-      "year": 2021,
-      "make": "Toyota",
-      "model": "C-HR",
-      "condition": "used",
-      "price": 24998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Toyota Corolla Hatchback CVT",
-      "vin": "JTNK4MBE1M3139907",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/8a0120f074b3.html",
+      "name": "2021 Toyota Highlander Hybrid Limited AWD",
+      "vin": "5TDEBRCH8MS059211",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/bdc95e2c1cca.html",
       "year": 2021,
       "make": "Toyota",
-      "model": "Corolla Hatchback CVT",
+      "model": "Highlander Hybrid",
       "condition": "used",
-      "price": 20493.0,
+      "price": 50493.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Toyota RAV4 Hybrid Limited AWD",
-      "vin": "2T3DWRFV4MW120358",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/5a4d527ea6b4.html",
+      "name": "2021 Toyota HighlanderXLE",
+      "vin": "5TDGZRBH9MS527629",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/cb86b75a6f0e.html",
       "year": 2021,
       "make": "Toyota",
-      "model": "RAV4 Hybrid",
+      "model": "Highlander",
       "condition": "used",
-      "price": 38493.0,
+      "price": 36493.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Volkswagen JETTA HIGHLINE",
+      "vin": "3VWE57BU4MM073677",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/2a2ab3bc4e49.html",
+      "year": 2021,
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "condition": "used",
+      "price": 18398.0,
       "price_currency": "CAD"
     },
     {
@@ -2236,7 +2269,18 @@
       "make": "Audi",
       "model": "RS5Base",
       "condition": "used",
-      "price": 69398.0,
+      "price": 67398.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Audi Q5Premium Plus",
+      "vin": "WA1EAAFY3N2090076",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/ca38acaa0c9d.html",
+      "year": 2022,
+      "make": "Audi",
+      "model": "Q5",
+      "condition": "used",
+      "price": 36398.0,
       "price_currency": "CAD"
     },
     {
@@ -2251,6 +2295,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Lexus RX450hBase",
+      "vin": "2T2JGMDA1NC072246",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/3124158bfe33.html",
+      "year": 2022,
+      "make": "Lexus",
+      "model": "RX450hBase",
+      "condition": "used",
+      "price": 50398.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Subaru Forester Wilderness",
       "vin": "JF2SKELC3NH449088",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/f77d94454532.html",
@@ -2262,25 +2317,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Toyota Corolla LE CVT",
-      "vin": "5YFBPMBE1NP332465",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/9f31bb9cc230.html",
+      "name": "2022 Toyota HighlanderXLE",
+      "vin": "5TDGZRBH6NS576563",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/004fdd6f8ca5.html",
       "year": 2022,
       "make": "Toyota",
-      "model": "Corolla",
+      "model": "Highlander",
       "condition": "used",
-      "price": 19398.0,
+      "price": 43398.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 BMW 330i xDriveBase",
-      "vin": "WBA83FF04PFN95864",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/2481618fce90.html",
+      "name": "2022 Toyota RAV4 XLE AWD",
+      "vin": "2T3R1RFV3NC322177",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/b4be6138eaac.html",
+      "year": 2022,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 36493.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Audi A5 QuattroPremium Plus",
+      "vin": "WAUFACF52PA043140",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/1d09b2cf98d5.html",
+      "year": 2023,
+      "make": "Audi",
+      "model": "A5",
+      "condition": "used",
+      "price": 39493.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 BMW X3xDrive30i",
+      "vin": "5UX53DP00P9R35971",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/5aba6d6a3507.html",
       "year": 2023,
       "make": "BMW",
-      "model": "330i xDriveBase",
+      "model": "X3xDrive30i",
       "condition": "used",
-      "price": 43398.0,
+      "price": 35398.0,
       "price_currency": "CAD"
     },
     {
@@ -2302,18 +2379,18 @@
       "make": "Infiniti",
       "model": "QX50",
       "condition": "used",
-      "price": 32398.0,
+      "price": 31398.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Lexus RX 500h",
-      "vin": "2T2BCMEA2PC009805",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/4f396c35f5b7.html",
+      "name": "2023 Lexus UX250h Luxury Package",
+      "vin": "JTHL9JBH9P2065907",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/6f4bfd85648c.html",
       "year": 2023,
       "make": "Lexus",
-      "model": "RX",
+      "model": "UX250h Luxury Package",
       "condition": "used",
-      "price": 59398.0,
+      "price": 40398.0,
       "price_currency": "CAD"
     },
     {
@@ -2328,17 +2405,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Toyota Corolla Hybrid SE AWD",
-      "vin": "JTDBDMHE3P3002953",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/6ab1919eee6e.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "Corolla Hybrid",
-      "condition": "used",
-      "price": 31800.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Toyota RAV4 XLE AWD",
       "vin": "2T3R1RFV4PC339220",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/ff252e16f910.html",
@@ -2350,6 +2416,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Toyota RAV4 Prime XSE AWD",
+      "vin": "JTMGB3FV6PD115105",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/58d1e2180883.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 43493.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Volkswagen Atlas Cross SportSEL Premium R-Line",
       "vin": "1V2FE2CA9PC201463",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/26075f83b9b9.html",
@@ -2357,7 +2434,7 @@
       "make": "Volkswagen",
       "model": "Atlas Cross Sport",
       "condition": "used",
-      "price": 40398.0,
+      "price": 36398.0,
       "price_currency": "CAD"
     },
     {
@@ -2368,7 +2445,7 @@
       "make": "Volvo",
       "model": "XC90",
       "condition": "used",
-      "price": 52398.0,
+      "price": 47388.0,
       "price_currency": "CAD"
     },
     {
@@ -2379,18 +2456,7 @@
       "make": "Buick",
       "model": "Encore GX",
       "condition": "used",
-      "price": 29398.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Lexus UX 250h AWD",
-      "vin": "JTHR9JBH0R2072290",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/1ae067520fe5.html",
-      "year": 2024,
-      "make": "Lexus",
-      "model": "UX",
-      "condition": "used",
-      "price": 41398.0,
+      "price": 27398.0,
       "price_currency": "CAD"
     },
     {
@@ -2401,7 +2467,7 @@
       "make": "Lexus",
       "model": "RX",
       "condition": "used",
-      "price": 51398.0,
+      "price": 50398.0,
       "price_currency": "CAD"
     },
     {
@@ -2412,18 +2478,7 @@
       "make": "Lexus",
       "model": "NX",
       "condition": "used",
-      "price": 48398.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Lexus UX 250h AWD",
-      "vin": "JTHR9JBH6R2076148",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/102161692f48.html",
-      "year": 2024,
-      "make": "Lexus",
-      "model": "UX",
-      "condition": "used",
-      "price": 36998.0,
+      "price": 47398.0,
       "price_currency": "CAD"
     },
     {
@@ -2438,17 +2493,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Lexus NX 350h",
-      "vin": "2T2GKCEZ6RC029504",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/a610b9e0ceed.html",
-      "year": 2024,
-      "make": "Lexus",
-      "model": "NX",
-      "condition": "used",
-      "price": 50398.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Lexus RX 350",
       "vin": "2T2BAMCA8RC042951",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/88378601d832.html",
@@ -2457,6 +2501,61 @@
       "model": "RX",
       "condition": "used",
       "price": 51398.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Lexus TX 500h",
+      "vin": "5TDABAB62RS002560",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/5c767677b806.html",
+      "year": 2024,
+      "make": "Lexus",
+      "model": "TX",
+      "condition": "used",
+      "price": 81398.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Lexus NX 450h+",
+      "vin": "JTJKKCFZ8R2020229",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/1f66a469f3e8.html",
+      "year": 2024,
+      "make": "Lexus",
+      "model": "NX",
+      "condition": "used",
+      "price": 62398.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Lexus NX350hBase",
+      "vin": "2T2GKCEZ3RC017181",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/d9dbf83f1dcd.html",
+      "year": 2024,
+      "make": "Lexus",
+      "model": "NX350hBase",
+      "condition": "used",
+      "price": 51398.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mazda Cx-5 Signature",
+      "vin": "JM3KFBEY4R0526878",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/e4016ff53e73.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "used",
+      "price": 36998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Tesla Y Base",
+      "vin": "7SAYGDEDXRF011851",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/d7e49873ffbf.html",
+      "year": 2024,
+      "make": "Tesla",
+      "model": "Y Base",
+      "condition": "used",
+      "price": 48493.0,
       "price_currency": "CAD"
     },
     {
@@ -2471,28 +2570,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota RAV4 Prime SE",
-      "vin": "JTMGB3FV9RD213578",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/fc6e67941797.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 46498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota Tacoma Double Cab AT",
-      "vin": "3TYLB5JN4RT051272",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/c4562dfacc6e.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "used",
-      "price": 58200.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Toyota RAV4 Hybrid XLE AWD",
       "vin": "2T3RWRFVXRW224835",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/dbf9f6c6358c.html",
@@ -2501,17 +2578,6 @@
       "model": "RAV4 Hybrid",
       "condition": "used",
       "price": 44498.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Toyota Corolla LE CVT",
-      "vin": "5YFB4MDE1RP192171",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/3bcaa0ec9cfe.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "used",
-      "price": 25493.0,
       "price_currency": "CAD"
     },
     {
@@ -2526,14 +2592,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota RAV4 SE",
+      "name": "2024 Toyota RAV4 HYBRID SE AWD",
       "vin": "2T34WRFV3RW191610",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/9a7d669c93ca.html",
       "year": 2024,
       "make": "Toyota",
-      "model": "RAV4",
+      "model": "RAV4 Hybrid",
       "condition": "used",
-      "price": 45493.0,
+      "price": 45800.0,
       "price_currency": "CAD"
     },
     {
@@ -2544,7 +2610,7 @@
       "make": "Volvo",
       "model": "XC90",
       "condition": "used",
-      "price": 54398.0,
+      "price": 51996.0,
       "price_currency": "CAD"
     },
     {
@@ -2555,7 +2621,7 @@
       "make": "Audi",
       "model": "Q5",
       "condition": "used",
-      "price": 52498.0,
+      "price": 50398.0,
       "price_currency": "CAD"
     },
     {
@@ -2591,47 +2657,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Lexus NX 350",
-      "vin": "2T2GGCEZ9SC073956",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/8115de1f9a61.html",
+      "name": "2025 Lexus UX 300h",
+      "vin": "JTHUCJDH9S2013320",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/029cc5c3762e.html",
       "year": 2025,
       "make": "Lexus",
-      "model": "NX",
+      "model": "UX",
       "condition": "used",
-      "price": 49998.0,
+      "price": 44398.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Lexus RX 350",
-      "vin": "2T2BAMCA0SC091860",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/fdbedacd086b.html",
-      "year": 2025,
-      "make": "Lexus",
-      "model": "RX",
-      "condition": "used",
-      "price": 56998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mercedes-Benz GLC3004Matic",
+      "name": "2025 Mercedes-Benz GLC300 4MATIC",
       "vin": "W1NKM4HBXSF315763",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/992afca14279.html",
       "year": 2025,
       "make": "Mercedes-Benz",
-      "model": "GLC3004Matic",
+      "model": "GLC300 4MATIC",
       "condition": "used",
-      "price": 54998.0,
+      "price": 53398.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota Crown Signia Limited",
-      "vin": "JTDACAAJ4S3012470",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/4c0c5d2de589.html",
+      "name": "2025 Porsche MacanBase",
+      "vin": "WP1AA2A5XSLB15244",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/7c1d3b9b08c3.html",
       "year": 2025,
-      "make": "Toyota",
-      "model": "Crown Signia",
+      "make": "Porsche",
+      "model": "Macan",
       "condition": "used",
-      "price": 52998.0,
+      "price": 68900.0,
       "price_currency": "CAD"
     },
     {
@@ -2642,7 +2697,7 @@
       "make": "Toyota",
       "model": "RAV4",
       "condition": "used",
-      "price": 42493.0,
+      "price": 41600.0,
       "price_currency": "CAD"
     },
     {
@@ -2657,25 +2712,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota Corolla Hybrid LE AWD",
-      "vin": "JTDBDMHE8S3026089",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/84db12132d8c.html",
+      "name": "2025 Toyota RAV4",
+      "vin": "2T3B1RFV5SW626994",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/ea904fa9a921.html",
       "year": 2025,
       "make": "Toyota",
-      "model": "Corolla Hybrid",
+      "model": "RAV4",
       "condition": "used",
-      "price": 34493.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Toyota RAV4 Hybrid XLE AWD",
-      "vin": "2T3RWRFV5SW294944",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/951bce39c987.html",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "RAV4 Hybrid",
-      "condition": "used",
-      "price": 46493.0,
+      "price": 37398.0,
       "price_currency": "CAD"
     },
     {
@@ -2690,17 +2734,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Lexus NX350",
-      "vin": "2T2GGCEZ4TC097082",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/209eef924cf1.html",
-      "year": 2026,
-      "make": "Lexus",
-      "model": "NX350",
-      "condition": "used",
-      "price": 52998.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Toyota 4Runner Hybrid PLATINUM",
       "vin": "JTEVB5BRXT5035656",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/77967be12f99.html",
@@ -2709,17 +2742,6 @@
       "model": "4Runner Hybrid",
       "condition": "used",
       "price": 78800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla L CVT",
-      "vin": "5YFB4MDE2TP445733",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/a6ca5811b81e.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "used",
-      "price": 28200.0,
       "price_currency": "CAD"
     },
     {
@@ -2734,14 +2756,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Corolla Hatchback CVT",
-      "vin": "JTNK4MBE1T3259303",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/251ac569aea1.html",
+      "name": "2026 Toyota Corolla L CVT",
+      "vin": "5YFB4MDE2TP445733",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/used/73d1fd116ce0.html",
       "year": 2026,
       "make": "Toyota",
-      "model": "Corolla Hatchback CVT",
+      "model": "Corolla",
       "condition": "used",
-      "price": 27493.0,
+      "price": 27300.0,
       "price_currency": "CAD"
     }
   ]
