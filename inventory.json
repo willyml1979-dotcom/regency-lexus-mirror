@@ -1,7 +1,7 @@
 {
   "dealership": "Regency Lexus",
-  "generated_at": "2026-12-10T19:24:52",
-  "vehicle_count": 319,
+  "generated_at": "2026-12-10T20:14:33",
+  "vehicle_count": 357,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -102,14 +102,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 RZ 450e Signature",
-      "vin": "JTJBCACB8TA002481",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/c118a8371659.html",
-      "condition": "new",
-      "price": 69835.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 TX Luxury",
       "vin": "5TDAAAB68TS061848",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/0c8ea0e4d1dc.html",
@@ -174,14 +166,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 RZ 450e Signature",
-      "vin": "JTJBCACB7TA005288",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/83171749905e.html",
-      "condition": "new",
-      "price": 69835.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 NX Hybrid Ultra Luxury",
       "vin": "2T2GKCEZ3TC069787",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/5c7a3aa5a238.html",
@@ -230,27 +214,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 NX Hybrid F Sport 2",
-      "vin": "2T2KKCEZ9TC071232",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/85e450c3c50a.html",
-      "condition": "new",
-      "price": 69037.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 TX Executive – 6P",
       "vin": "5TDAAAB60TS074349",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/70d1dd77a3ec.html",
       "condition": "new",
       "price": 85106.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 IS F Sport 2",
-      "vin": "JTHGZ1E22T5047377",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/f14c5f223032.html",
-      "condition": "new",
-      "price": 63657.0,
       "price_currency": "CAD"
     },
     {
@@ -286,14 +254,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 NX Premium",
-      "vin": "2T2GGCEZ9TC116709",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/c304d14d099a.html",
-      "condition": "new",
-      "price": 58575.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 RZ 550e F SPORT",
       "vin": "JTJBCACB2TA007272",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/53f22fcadd01.html",
@@ -302,19 +262,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 TX Hybrid F Sport Performance 3 + Towing Hitch",
-      "vin": "5TDABAB66T1653853",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/52f5119fb573.html",
-      "condition": "new",
-      "price": 95391.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 UX Hybrid F SPORT",
       "vin": "JTHUCJDH1T2018593",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/0d534029f42a.html",
       "condition": "new",
-      "price": 56667.0,
+      "price": 56669.0,
       "price_currency": "CAD"
     },
     {
@@ -322,7 +274,7 @@
       "vin": "JTHUCJDH8T2018560",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4b51d16be844.html",
       "condition": "new",
-      "price": 56667.0,
+      "price": 56669.0,
       "price_currency": "CAD"
     },
     {
@@ -378,7 +330,7 @@
       "vin": "JTHUCJDH4T2018863",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/e415b1a6bd26.html",
       "condition": "new",
-      "price": 56667.0,
+      "price": 56669.0,
       "price_currency": "CAD"
     },
     {
@@ -419,14 +371,6 @@
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/9e7bd416de2a.html",
       "condition": "new",
       "price": 80630.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Luxury",
-      "vin": "2T2BAMCA4TC150989",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/0a1d9fe46852.html",
-      "condition": "new",
-      "price": 71794.0,
       "price_currency": "CAD"
     },
     {
@@ -487,14 +431,6 @@
     },
     {
       "name": "Lexus2026 UX Hybrid F SPORT",
-      "vin": "JTHUCJDHXT2019659",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/dd176422191c.html",
-      "condition": "new",
-      "price": 56669.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid F SPORT",
       "vin": "JTHUCJDH4T2019706",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/c81dd8f387f0.html",
       "condition": "new",
@@ -510,14 +446,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 TX Ultra Luxury",
-      "vin": "5TDAAAB60T1703089",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/c00f055e7b1f.html",
-      "condition": "new",
-      "price": 75453.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 NX Hybrid Executive",
       "vin": "2T2GKCEZ8TC079294",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/bb8cd319754e.html",
@@ -526,27 +454,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 NX Premium",
-      "vin": "2T2GGCEZ7T1706455",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/cb1104ecd1a0.html",
-      "condition": "new",
-      "price": 58575.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 LX 600 Luxury",
       "vin": "JTJGB7CX7T4102125",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/5c4baec721f8.html",
       "condition": "new",
       "price": 157680.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid 300h",
-      "vin": "JTHUCJDH0T2020464",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/d0afa8db5728.html",
-      "condition": "new",
-      "price": 53354.0,
       "price_currency": "CAD"
     },
     {
@@ -614,14 +526,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 TX Hybrid F Sport Performance 2 + Towing Hitch",
-      "vin": "5TDABAB68T1730479",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/1fc442eab0fe.html",
-      "condition": "new",
-      "price": 89391.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 TX Executive – 7P",
       "vin": "5TDAAAB60T1729524",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4baee314a749.html",
@@ -630,33 +534,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 TX Executive – 7P",
-      "vin": "5TDAAAB60T1729915",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2fb89295b156.html",
-      "condition": "new",
-      "price": 83706.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 NX Premium",
       "vin": "2T2GGCEZXT1737460",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/e3a301b63ab5.html",
-      "condition": "new",
-      "price": 57925.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Hybrid Luxury",
-      "vin": "2T2KKCEZ8T1739330",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/774b3f72839e.html",
-      "condition": "new",
-      "price": 65010.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Premium",
-      "vin": "2T2KKCEZ8T1740963",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/8d5866a3d16d.html",
       "condition": "new",
       "price": 57925.0,
       "price_currency": "CAD"
@@ -743,42 +623,10 @@
     },
     {
       "name": "Lexus2026 UX Hybrid 300h",
-      "vin": "JTHUCJDH7T2021336",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/5d40bd52ae2e.html",
-      "condition": "new",
-      "price": 53354.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid 300h",
       "vin": "JTHUCJDHXT1747109",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/81b1f6bb49cb.html",
       "condition": "new",
       "price": 54004.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 TX Ultra Luxury",
-      "vin": "5TDAAAB68T1729681",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/99f6e06cb950.html",
-      "condition": "new",
-      "price": 76103.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 TX Ultra Luxury",
-      "vin": "5TDAAAB68T1729473",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/24717debd029.html",
-      "condition": "new",
-      "price": 75453.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Hybrid Executive",
-      "vin": "2T2GKCEZ8T1737150",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4204011b6349.html",
-      "condition": "new",
-      "price": 73723.0,
       "price_currency": "CAD"
     },
     {
@@ -799,26 +647,10 @@
     },
     {
       "name": "Lexus2026 UX Hybrid F SPORT",
-      "vin": "JTHUCJDH0T2021338",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/5bebcce2a13b.html",
-      "condition": "new",
-      "price": 56669.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid F SPORT",
       "vin": "JTHUCJDH0T2021372",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/b5af6c95b295.html",
       "condition": "new",
       "price": 50000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid 300h",
-      "vin": "JTHUCJDH0T2021548",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/bca35b15a966.html",
-      "condition": "new",
-      "price": 48540.0,
       "price_currency": "CAD"
     },
     {
@@ -835,14 +667,6 @@
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/b432edc74c64.html",
       "condition": "new",
       "price": 76585.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 TX Hybrid F Sport Performance 3",
-      "vin": "5TDABAB6XT1730601",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/df8ee7f03f8c.html",
-      "condition": "new",
-      "price": 94244.0,
       "price_currency": "CAD"
     },
     {
@@ -910,14 +734,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 NX Hybrid Executive",
-      "vin": "2T2GKCEZ9TC083953",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/6ad932c3f74f.html",
-      "condition": "new",
-      "price": 74373.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 UX Hybrid 300h",
       "vin": "JTHUCJDH3T2021639",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/761e1ffaa95a.html",
@@ -934,27 +750,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 NX Hybrid Luxury",
-      "vin": "2T2GKCEZ3T1742226",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/e5ac7292968d.html",
-      "condition": "new",
-      "price": 65660.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 UX Hybrid F SPORT",
       "vin": "JTHUCJDH9T2021578",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/c4aeb78f9d4b.html",
       "condition": "new",
       "price": 50000.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Hybrid 350h Ultra Luxury",
-      "vin": "2T2BBMCAXTC152517",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/e77a40124cd9.html",
-      "condition": "new",
-      "price": 78059.0,
       "price_currency": "CAD"
     },
     {
@@ -987,14 +787,6 @@
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ff8ab4c0aa2e.html",
       "condition": "new",
       "price": 48540.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 ESh Premium+",
-      "vin": "JTHBGCD11T2006471",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/e75fda78a962.html",
-      "condition": "new",
-      "price": 69405.0,
       "price_currency": "CAD"
     },
     {
@@ -1046,14 +838,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 NX Hybrid Executive",
-      "vin": "2T2GKCEZ4TC084072",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ce618a19d409.html",
-      "condition": "new",
-      "price": 73723.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 NX Hybrid Ultra Luxury",
       "vin": "2T2GKCEZ4TC085044",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/88cff42b4adb.html",
@@ -1067,62 +851,6 @@
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/5627d4295d82.html",
       "condition": "new",
       "price": 66682.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Hybrid Premium",
-      "vin": "2T2GKCEZ5TC084937",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/bb2ed6711cbe.html",
-      "condition": "new",
-      "price": 60870.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid 300h",
-      "vin": "JTHUCJDH0T1763342",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/02b71d8548be.html",
-      "condition": "new",
-      "price": 47890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid 300h",
-      "vin": "JTHUCJDH0T1763347",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/c14be46b5f25.html",
-      "condition": "new",
-      "price": 54004.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid 300h",
-      "vin": "JTHUCJDH3T1763510",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/75eb0ad15b5d.html",
-      "condition": "new",
-      "price": 53354.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid 300h",
-      "vin": "JTHUCJDH3T1763511",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/f234746ce540.html",
-      "condition": "new",
-      "price": 53354.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid F SPORT",
-      "vin": "JTHUCJDH3T1763556",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/73c37b514d06.html",
-      "condition": "new",
-      "price": 55629.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid F SPORT",
-      "vin": "JTHUCJDH3T1763581",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/308567296267.html",
-      "condition": "new",
-      "price": 56667.0,
       "price_currency": "CAD"
     },
     {
@@ -1142,6 +870,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Lexus2026 UX Hybrid 300h",
+      "vin": "JTHUCJDH7T2022079",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/1c0a440c9cf9.html",
+      "condition": "new",
+      "price": 53354.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Lexus2026 UX Hybrid F SPORT",
       "vin": "JTHUCJDH1T2022028",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/155e5560ee4e.html",
@@ -1155,14 +891,6 @@
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/6d3cb063b103.html",
       "condition": "new",
       "price": 95391.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Premium",
-      "vin": "2T2BAMCA4TC166240",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/53b36c3c4014.html",
-      "condition": "new",
-      "price": 64380.0,
       "price_currency": "CAD"
     },
     {
@@ -1230,41 +958,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2027 ES All-Electric 350e Premium",
-      "vin": "JTHBDCD11X1764602",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2bcb1373f7fa.html",
-      "condition": "new",
-      "price": 66960.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ3T2176465",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/1bd84c663b74.html",
-      "condition": "new",
-      "price": 63485.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ3T1764677",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/e1d9485ef3c3.html",
-      "condition": "new",
-      "price": 63485.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
       "vin": "JTJHKCFZ3T1764742",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/5a96f0b6ee1b.html",
-      "condition": "new",
-      "price": 62835.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ3T1764773",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/dd92b1528b60.html",
       "condition": "new",
       "price": 62835.0,
       "price_currency": "CAD"
@@ -1283,30 +979,6 @@
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/c2bbc6b7fa00.html",
       "condition": "new",
       "price": 79450.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2027 GX 550 - Executive",
-      "vin": "JTJVBCDX0T1768054",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/0791910b390b.html",
-      "condition": "new",
-      "price": 117126.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2027 GX 550 - Executive",
-      "vin": "JTJVBCDX0T1768055",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/670f03470cc4.html",
-      "condition": "new",
-      "price": 117126.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2027 GX 550 - Overtrail Plus",
-      "vin": "JTJVBCDX0X1768081",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4ce3f79ee0e9.html",
-      "condition": "new",
-      "price": 117009.0,
       "price_currency": "CAD"
     },
     {
@@ -1334,30 +1006,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2027 ES Hybrid 350h Premium+",
-      "vin": "JTHBGCD11T1783557",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ffaf29d7b6bc.html",
-      "condition": "new",
-      "price": 69190.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ3T1783735",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/107eae67cf25.html",
-      "condition": "new",
-      "price": 62835.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ3T1783866",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/23b982a7e8d8.html",
-      "condition": "new",
-      "price": 62835.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 UX Hybrid F SPORT",
       "vin": "JTHUCJDH4T2022203",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/3633989c9d0a.html",
@@ -1379,14 +1027,6 @@
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/22bf0b512633.html",
       "condition": "new",
       "price": 53354.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Hybrid 350h Luxury",
-      "vin": "2T2BBMCA8TC160695",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/b7c0810c7b34.html",
-      "condition": "new",
-      "price": 74554.0,
       "price_currency": "CAD"
     },
     {
@@ -1462,22 +1102,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 RX Hybrid 350h Luxury",
-      "vin": "2T2BBMCA8T1741510",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/d70448055389.html",
-      "condition": "new",
-      "price": 74554.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Executive",
-      "vin": "2T2GGCEZ0T1736425",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/a62028735d09.html",
-      "condition": "new",
-      "price": 71298.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 NX Hybrid Luxury",
       "vin": "2T2GKCEZ5T1742266",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4b01e739c525.html",
@@ -1510,14 +1134,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2027 IS F Sport 3",
-      "vin": "JTHGZ1E20V1764405",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/aaa1a9db3e48.html",
-      "condition": "new",
-      "price": 71145.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 TX Hybrid F Sport Performance 3",
       "vin": "5TDABAB66TS030708",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/07bfe8cbc77d.html",
@@ -1542,35 +1158,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 RX Hybrid 350h Ultra Luxury",
-      "vin": "2T2BBMCA1TC160327",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/6a931da18ecf.html",
-      "condition": "new",
-      "price": 78059.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 IS F Sport 2",
       "vin": "JTHGZ1E20T5053419",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/8f32292dbb1c.html",
       "condition": "new",
       "price": 63657.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ8T2108487",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/28aa9104911d.html",
-      "condition": "new",
-      "price": 62835.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ8T2108280",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/93596bc18491.html",
-      "condition": "new",
-      "price": 62835.0,
       "price_currency": "CAD"
     },
     {
@@ -1582,22 +1174,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2027 RX Plug-In Hybrid 450h+ Executive",
-      "vin": "JTJCJMGA2V1763681",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ceeab527dc65.html",
-      "condition": "new",
-      "price": 89995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2027 GX 550 - Premium",
-      "vin": "JTJTBCDX5T1787767",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/6195e34aa85e.html",
-      "condition": "new",
-      "price": 99705.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2027 GX 550 - Luxury",
       "vin": "JTJVBCDX1T1787775",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/87a12b565bb8.html",
@@ -1606,35 +1182,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2027 GX 550 - Luxury",
-      "vin": "JTJVBCDX1T1787780",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/bc8de13476ec.html",
-      "condition": "new",
-      "price": 112590.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Hybrid 350h Luxury",
-      "vin": "2T2BBMCA4T1743134",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ee80b51f91d3.html",
-      "condition": "new",
-      "price": 73904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
       "vin": "JTJHKCFZ4T1764679",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/8abd624a0a60.html",
       "condition": "new",
       "price": 63485.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2027 RX Plug-In Hybrid 450h+ Executive",
-      "vin": "JTJCJMGA3T1763672",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/a948bc14ab2d.html",
-      "condition": "new",
-      "price": 89995.0,
       "price_currency": "CAD"
     },
     {
@@ -1667,38 +1219,6 @@
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/c5e29713711b.html",
       "condition": "new",
       "price": 53354.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 TX Hybrid F Sport Performance 3 + Towing Hitch",
-      "vin": "5TDABAB69TS030346",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/3e7977282372.html",
-      "condition": "new",
-      "price": 95391.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Hybrid 350h Premium",
-      "vin": "2T2BBMCA7TC161238",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/07e7fc1b9f22.html",
-      "condition": "new",
-      "price": 67140.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid F SPORT",
-      "vin": "JTHUCJDH7T2022681",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/b814fb5d839d.html",
-      "condition": "new",
-      "price": 56669.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ3T2108686",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/d8643b4dc2b6.html",
-      "condition": "new",
-      "price": 62835.0,
       "price_currency": "CAD"
     },
     {
@@ -1735,14 +1255,6 @@
     },
     {
       "name": "Lexus2026 RX Plug-In Hybrid 450h+ Ultra Premium",
-      "vin": "JTJCJMGA1T2052646",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/35f8a1564c27.html",
-      "condition": "new",
-      "price": 81990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Plug-In Hybrid 450h+ Ultra Premium",
       "vin": "JTJCJMGA9T2052412",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/a52b1377634c.html",
       "condition": "new",
@@ -1751,34 +1263,10 @@
     },
     {
       "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ6T1764693",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2b659729d942.html",
-      "condition": "new",
-      "price": 63485.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
       "vin": "JTJHKCFZ2T1764657",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/42933e06274b.html",
       "condition": "new",
       "price": 63485.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid 300h",
-      "vin": "JTHUCJDH0T1763357",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/bc52ab97c2fe.html",
-      "condition": "new",
-      "price": 54004.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ2T1764777",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/f57a0d351894.html",
-      "condition": "new",
-      "price": 62835.0,
       "price_currency": "CAD"
     },
     {
@@ -1806,22 +1294,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2027 TX 350 - Executive – 7 Passenger",
-      "vin": "5TDAAAB68T1761443",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/f51ee1062a63.html",
-      "condition": "new",
-      "price": 83991.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2027 RX 350h Luxury",
-      "vin": "2T2BBMCA0V1757783",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4417047fe646.html",
-      "condition": "new",
-      "price": 74915.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2027 RX 350h Executive",
       "vin": "2T2BBMCA0V1758074",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/989bb8624b03.html",
@@ -1839,42 +1311,10 @@
     },
     {
       "name": "Lexus2027 RX 350h Executive",
-      "vin": "2T2BBMCA0V1758591",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/8e300a30ac47.html",
-      "condition": "new",
-      "price": 82266.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2027 RX 350h Executive",
       "vin": "2T2BBMCA0V1758662",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/bebbfde88355.html",
       "condition": "new",
       "price": 82266.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2027 RX 350h Ultra Luxury",
-      "vin": "2T2BBMCA0V1759298",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/d1e35326f51a.html",
-      "condition": "new",
-      "price": 77766.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2027 RX 500h F SPORT Performance 3",
-      "vin": "2T2BCMEA5V1760012",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/6a0e9b83eb11.html",
-      "condition": "new",
-      "price": 92756.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Hybrid 350h Premium",
-      "vin": "2T2BBMCA7TC162485",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/a7fe10e99cf3.html",
-      "condition": "new",
-      "price": 67140.0,
       "price_currency": "CAD"
     },
     {
@@ -1886,59 +1326,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 NX Hybrid Premium",
-      "vin": "2T2GKCEZ5TC086851",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2a44db118161.html",
-      "condition": "new",
-      "price": 61520.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Hybrid 350h Executive",
-      "vin": "2T2BBMCA9TC163234",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/9a0da3f5ac92.html",
-      "condition": "new",
-      "price": 82559.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2026 NX Luxury",
       "vin": "2T2GGCEZ4TC139380",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/b0dd32239fda.html",
       "condition": "new",
       "price": 62064.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Ultra Luxury",
-      "vin": "2T2BAMCA8TC168248",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/8e1e58850ec4.html",
-      "condition": "new",
-      "price": 75299.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Hybrid 350h Luxury",
-      "vin": "2T2BBMCA3TC163357",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/519e18692c5c.html",
-      "condition": "new",
-      "price": 73904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ7T2109002",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/cf69e3047793.html",
-      "condition": "new",
-      "price": 62835.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 UX Hybrid 300h",
-      "vin": "JTHUCJDH3T2022788",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/76eef3518364.html",
-      "condition": "new",
-      "price": 53354.0,
       "price_currency": "CAD"
     },
     {
@@ -1966,35 +1358,947 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
-      "vin": "JTJHKCFZ3T2109563",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4522bafb5990.html",
-      "condition": "new",
-      "price": 63485.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 NX Plug-In Hybrid Executive",
-      "vin": "JTJHKCFZ5T2109323",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2326a4f7622b.html",
-      "condition": "new",
-      "price": 80100.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Lexus2026 RX Plug-In Hybrid 450h+ Executive",
-      "vin": "JTJCJMGA2T2053580",
-      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/cf9934b93643.html",
-      "condition": "new",
-      "price": 90880.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Lexus2027 ES All-Electric 350e Premium",
       "vin": "JTHBCCA12V2005266",
       "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/effb6f6e29eb.html",
       "condition": "new",
       "price": 67610.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Executive",
+      "vin": "2T2GGCEZXTC140565",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/73dd4e4fe113.html",
+      "condition": "new",
+      "price": 71298.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 UX Hybrid 300h",
+      "vin": "JTHUCJDH5T2022968",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/0bc1debdec73.html",
+      "condition": "new",
+      "price": 53354.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Hybrid Luxury",
+      "vin": "2T2GKCEZ0TC087096",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2ae4f0e5ccbe.html",
+      "condition": "new",
+      "price": 65660.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 UX Hybrid 300h",
+      "vin": "JTHUCJDHXT2022996",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4fa068e26471.html",
+      "condition": "new",
+      "price": 53354.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 ES All-Electric 350e Premium",
+      "vin": "JTHBCCA16V2005870",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2b32dd6713ea.html",
+      "condition": "new",
+      "price": 66960.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ6T2109914",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/0918abae2c2b.html",
+      "condition": "new",
+      "price": 63485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 UX Hybrid F SPORT",
+      "vin": "JTHUCJDH9T2023105",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/1c5e4f79299f.html",
+      "condition": "new",
+      "price": 56669.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ4T2110351",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/a6324f587f86.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Plug-In Hybrid 450h+ Executive",
+      "vin": "JTJCJMGA2V2053808",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/fe6ca0308bc7.html",
+      "condition": "new",
+      "price": 89995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ3T2110325",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/53756c403d6a.html",
+      "condition": "new",
+      "price": 63485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 TX Executive – 7P",
+      "vin": "5TDAAAB64TS101083",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ad8ae9d159d9.html",
+      "condition": "new",
+      "price": 83706.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 TX Ultra Luxury",
+      "vin": "5TDAAAB62TS100708",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4110dc238866.html",
+      "condition": "new",
+      "price": 76103.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Executive",
+      "vin": "JTJHKCFZ9T2110670",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/dd2ed5822a5b.html",
+      "condition": "new",
+      "price": 79450.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Premium",
+      "vin": "2T2GGCEZ5TC141249",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/1dc91286841c.html",
+      "condition": "new",
+      "price": 57925.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 TX 350 - Luxury",
+      "vin": "5TDAAAB60T1771399",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/61453a893e0a.html",
+      "condition": "new",
+      "price": 73450.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 TX 350 - Executive – 7 Passenger",
+      "vin": "5TDAAAB60T1771436",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2ec013229dc2.html",
+      "condition": "new",
+      "price": 83991.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 TX 350 - Ultra Luxury",
+      "vin": "5TDAAAB60T1771503",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/fc2e1ec46f24.html",
+      "condition": "new",
+      "price": 75726.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 TX 350 - Ultra Luxury",
+      "vin": "5TDAAAB60T1771578",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/872642f702ab.html",
+      "condition": "new",
+      "price": 75726.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 TX 350 - Executive – 7 Passenger",
+      "vin": "5TDAAAB60T1771685",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/9bec5b656fcf.html",
+      "condition": "new",
+      "price": 83991.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 TX 350 - Executive – 6 Passenger",
+      "vin": "5TDAAAB60V1771705",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/76929bcd5171.html",
+      "condition": "new",
+      "price": 85391.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 TX 350 - Executive – 7 Passenger",
+      "vin": "5TDAAAB68T1771744",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/aa6e8195bf4f.html",
+      "condition": "new",
+      "price": 83991.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Premium",
+      "vin": "2T2BBMCA7T1778929",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/42e71541ee04.html",
+      "condition": "new",
+      "price": 67325.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA7T1778933",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/fafa254b989e.html",
+      "condition": "new",
+      "price": 74265.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA7T1779040",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/7faad2afc9c7.html",
+      "condition": "new",
+      "price": 74915.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA7T1779227",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/be645f4f0049.html",
+      "condition": "new",
+      "price": 74915.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA7T1779231",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/eef0c64e02d8.html",
+      "condition": "new",
+      "price": 74915.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA7T1779245",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/1e97b8fa74c1.html",
+      "condition": "new",
+      "price": 74915.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA7T1779263",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/8f6b970767be.html",
+      "condition": "new",
+      "price": 74915.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Premium",
+      "vin": "2T2BBMCA7T1779424",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/7b79786244f8.html",
+      "condition": "new",
+      "price": 67975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Premium",
+      "vin": "2T2BBMCA7T1779429",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/9c72e98d8e35.html",
+      "condition": "new",
+      "price": 67975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA7T1779500",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/0614e71a089c.html",
+      "condition": "new",
+      "price": 74265.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Premium",
+      "vin": "2T2BBMCA7X1779543",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/021d03e4333b.html",
+      "condition": "new",
+      "price": 67975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA7X1779582",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/849c8df171fa.html",
+      "condition": "new",
+      "price": 74265.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Premium",
+      "vin": "2T2BBMCA7X1779602",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/7efe35e02b7e.html",
+      "condition": "new",
+      "price": 67975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Premium",
+      "vin": "2T2BBMCA7X1779606",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/d0e93b17ac92.html",
+      "condition": "new",
+      "price": 67975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA7X1779652",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/3c6dbb7ea737.html",
+      "condition": "new",
+      "price": 74265.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA7X1779660",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/b781d9736909.html",
+      "condition": "new",
+      "price": 74265.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA7X1779673",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/f1ef10191bd1.html",
+      "condition": "new",
+      "price": 74265.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Premium",
+      "vin": "2T2BBMCA7X1779706",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/dba7b1cd185f.html",
+      "condition": "new",
+      "price": 67975.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Premium",
+      "vin": "2T2BBMCA7X1779902",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/59e4375a5acf.html",
+      "condition": "new",
+      "price": 67325.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Premium",
+      "vin": "2T2BBMCA7X1779906",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/1d1278b2936a.html",
+      "condition": "new",
+      "price": 67325.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Ultra Luxury",
+      "vin": "2T2BBMCA7X1779990",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/6704fb5969a1.html",
+      "condition": "new",
+      "price": 78416.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Ultra Luxury",
+      "vin": "2T2BBMCA7X1780067",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/b17d9433e51e.html",
+      "condition": "new",
+      "price": 78416.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Ultra Luxury",
+      "vin": "2T2BBMCA7X1780118",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/8ef0214d3a90.html",
+      "condition": "new",
+      "price": 78416.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Plug-In Hybrid 450h+ Ultra Premium",
+      "vin": "JTJCJMGA9T1782171",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/a642d0eeea6f.html",
+      "condition": "new",
+      "price": 81105.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Plug-In Hybrid 450h+ Ultra Premium",
+      "vin": "JTJCJMGA9T1782176",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/df3f15d57803.html",
+      "condition": "new",
+      "price": 81105.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Plug-In Hybrid 450h+ Ultra Premium",
+      "vin": "JTJCJMGA9T1782191",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/cd1da2dd9a88.html",
+      "condition": "new",
+      "price": 81105.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Plug-In Hybrid 450h+ Ultra Premium",
+      "vin": "JTJCJMGA9T1782205",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/7103bfdc3b80.html",
+      "condition": "new",
+      "price": 81105.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 ES Hybrid 350h Premium",
+      "vin": "JTHBGCD11T1783459",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ab969a82e109.html",
+      "condition": "new",
+      "price": 65870.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 ES Hybrid 350h Premium",
+      "vin": "JTHBCCA16V1783587",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/f220c5f86aa7.html",
+      "condition": "new",
+      "price": 65870.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ8T1783671",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/0b01eb6af217.html",
+      "condition": "new",
+      "price": 63485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ0T1783673",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/7b3c3b358511.html",
+      "condition": "new",
+      "price": 63485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ0T1783711",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ea05cb84d765.html",
+      "condition": "new",
+      "price": 63485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ0T1783719",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ec79acf3973c.html",
+      "condition": "new",
+      "price": 63485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ5T1783755",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/42ce122570be.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ6T1783812",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/bc3958d5107b.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ0T1783940",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/7a3db0504811.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ0T1783942",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/6837b949aa4d.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ0T1783944",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/9bd9fc9f7f53.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ0T1783993",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/9fc7356371ed.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Executive",
+      "vin": "JTJHKCFZXT1784015",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4c871f3c1d8f.html",
+      "condition": "new",
+      "price": 80100.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Executive",
+      "vin": "JTJHKCFZ6T1784026",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/a552fe5620e8.html",
+      "condition": "new",
+      "price": 80100.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid F SPORT 2",
+      "vin": "JTJKKCFZ5T1784148",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/fb21ec4c5446.html",
+      "condition": "new",
+      "price": 76585.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 UX Hybrid 300h",
+      "vin": "JTHUCJDH5T1784641",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/0314ffc60b76.html",
+      "condition": "new",
+      "price": 53354.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 UX Hybrid 300h",
+      "vin": "JTHUCJDH7T1784709",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ffe43b93cb66.html",
+      "condition": "new",
+      "price": 53354.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 LX Hybrid 700h - Luxury",
+      "vin": "JTJGD7CX8V1786027",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/d32d2d8bfa02.html",
+      "condition": "new",
+      "price": 165696.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 GX 550 - Premium",
+      "vin": "JTJVBCDX1V1787770",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/c370c3390e62.html",
+      "condition": "new",
+      "price": 99705.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX 350 F SPORT 3",
+      "vin": "2T2BAMCA4T1798071",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2c20e43de8b2.html",
+      "condition": "new",
+      "price": 80486.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Plug-In Hybrid 450h+ Executive",
+      "vin": "JTJCJMGA2T1802585",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/24f97d07349a.html",
+      "condition": "new",
+      "price": 90645.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 IS F Sport 2",
+      "vin": "JTHGZ1E26V1803755",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/49b992a3cf05.html",
+      "condition": "new",
+      "price": 64270.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 ES All-Electric 500e Luxury",
+      "vin": "JTHBCCA16V1803848",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/0dba9a3c6e0b.html",
+      "condition": "new",
+      "price": 78175.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Executive",
+      "vin": "2T2BBMCA0VC166283",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/982becfbe31a.html",
+      "condition": "new",
+      "price": 82266.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 UX Hybrid 300h",
+      "vin": "JTHUCJDH3T2023231",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/56538fb2fc2e.html",
+      "condition": "new",
+      "price": 54004.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Hybrid Luxury",
+      "vin": "2T2GKCEZ4TC087683",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/02f8d41e3d1b.html",
+      "condition": "new",
+      "price": 65010.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 UX Hybrid 300h",
+      "vin": "JTHUCJDHXT2023212",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/e9e2a7459d68.html",
+      "condition": "new",
+      "price": 47890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ2T2110736",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/e6fd81eafec8.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 UX Hybrid F SPORT",
+      "vin": "JTHUCJDH5T2023196",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2c65d1a6d0f5.html",
+      "condition": "new",
+      "price": 55629.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Hybrid Executive",
+      "vin": "2T2GKCEZ5TC087336",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/c2d7bf5c9963.html",
+      "condition": "new",
+      "price": 73723.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX 350 Ultra Luxury",
+      "vin": "2T2BAMCA4T1780146",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2d7817774df0.html",
+      "condition": "new",
+      "price": 75661.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Plug-In Hybrid 450h+ Executive",
+      "vin": "JTJCJMGA5V1782241",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/e6f3935bac05.html",
+      "condition": "new",
+      "price": 90645.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Luxury",
+      "vin": "2T2BBMCA6T1779312",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4938ead9842e.html",
+      "condition": "new",
+      "price": 74915.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 IS F Sport 3",
+      "vin": "JTHBZ1E2XT1764388",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/3e9a1b1e559b.html",
+      "condition": "new",
+      "price": 71145.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 ES Hybrid 350h Premium+",
+      "vin": "JTHBGCD11T1783513",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/35815a5b67d1.html",
+      "condition": "new",
+      "price": 69840.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Premium",
+      "vin": "2T2GGCEZ5TC143339",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/77ad2a85521a.html",
+      "condition": "new",
+      "price": 57925.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Hybrid Premium",
+      "vin": "2T2GKCEZXTC087736",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/37c50095c294.html",
+      "condition": "new",
+      "price": 61520.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ6T2111971",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/3f25f57ae7ff.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 TX 350 - Executive – 7 Passenger",
+      "vin": "5TDAAAB68VS103714",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4c149141d0d9.html",
+      "condition": "new",
+      "price": 83991.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 ES All-Electric 350e Premium",
+      "vin": "JTHBCCA16V2006212",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/3ddc626cc79d.html",
+      "condition": "new",
+      "price": 67610.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Premium",
+      "vin": "2T2GGCEZ5TC136438",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/0af856b420ec.html",
+      "condition": "new",
+      "price": 58575.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 TX Hybrid F Sport Performance 3",
+      "vin": "5TDABAB60TS032373",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ec35e6574b13.html",
+      "condition": "new",
+      "price": 94244.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 GX 550 - Overtrail Plus",
+      "vin": "JTJTBCDX4V5110959",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/3ebf276a7138.html",
+      "condition": "new",
+      "price": 117009.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ6T2111968",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/5840b24e9033.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ5T2111458",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4e12dadafd7e.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 ES All-Electric 350e Premium",
+      "vin": "JTHBCCA18V2006406",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/93d1a18b3e74.html",
+      "condition": "new",
+      "price": 67610.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 TX Hybrid F Sport Performance 3 + Towing Hitch",
+      "vin": "5TDABAB64TS027788",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/2d8b28b2f78c.html",
+      "condition": "new",
+      "price": 95391.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Plug-In Hybrid 450h+ Executive",
+      "vin": "JTJCJMGAXV2054673",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/825fde6ceddb.html",
+      "condition": "new",
+      "price": 89995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ0T2112095",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/89f670979d23.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 UX Hybrid 300h",
+      "vin": "JTHUCJDH2T2023303",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/de12eecd0765.html",
+      "condition": "new",
+      "price": 53354.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ2T2111918",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/64a6f15991d6.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 UX Hybrid 300h",
+      "vin": "JTHUCJDH5T2023327",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/06a21a7af1c8.html",
+      "condition": "new",
+      "price": 47890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 GX 550 - Luxury",
+      "vin": "JTJVBCDX1V5113021",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/d0c2bd6ca950.html",
+      "condition": "new",
+      "price": 112590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 NX Plug-in Hybrid Executive",
+      "vin": "JTJHKCFZ0T1805188",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/3ba4a7949d03.html",
+      "condition": "new",
+      "price": 79595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 NX Plug-in Hybrid Luxury",
+      "vin": "JTJHKCFZ0T1805209",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4457ccb0688f.html",
+      "condition": "new",
+      "price": 69995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 NX Plug-in Hybrid Luxury",
+      "vin": "JTJHKCFZ0T1805209",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/93e6ad5c0159.html",
+      "condition": "new",
+      "price": 69995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 NX Plug-in Hybrid Luxury",
+      "vin": "JTJHKCFZ0T1805227",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/48986b8f792f.html",
+      "condition": "new",
+      "price": 69995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 NX Plug-in Hybrid Luxury",
+      "vin": "JTJHKCFZ0T1805238",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/698c592df6c0.html",
+      "condition": "new",
+      "price": 69995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 NX Plug-in Hybrid Luxury",
+      "vin": "JTJHKCFZ0T1805264",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/f9e113cb335c.html",
+      "condition": "new",
+      "price": 69995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 NX Plug-in Hybrid Luxury",
+      "vin": "JTJHKCFZ0T1805266",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ca2ecdeb95be.html",
+      "condition": "new",
+      "price": 69995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 GX 550 - Premium",
+      "vin": "JTJTBCDXXV5113252",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/89b1aaabf464.html",
+      "condition": "new",
+      "price": 99705.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 350h Ultra Luxury",
+      "vin": "2T2BBMCA3VC168061",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/4256ab74e7f8.html",
+      "condition": "new",
+      "price": 77766.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ5T2111377",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/ac464e02684f.html",
+      "condition": "new",
+      "price": 63485.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 NX Plug-In Hybrid Ultra Premium",
+      "vin": "JTJHKCFZ5T2111914",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/744a5fe9a648.html",
+      "condition": "new",
+      "price": 62835.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 TX Hybrid F Sport Performance 2 + Towing Hitch",
+      "vin": "5TDABAB67TS031771",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/e33c2b72a5a1.html",
+      "condition": "new",
+      "price": 89391.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2026 TX Executive – 7P",
+      "vin": "5TDAAAB61TS100148",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/94a1dfdde68a.html",
+      "condition": "new",
+      "price": 83706.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 RX Hybrid 500h F SPORT Performance 3",
+      "vin": "2T2BCMEA5VC027809",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/7acbcd309445.html",
+      "condition": "new",
+      "price": 92756.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 NX Plug-in Hybrid Luxury",
+      "vin": "JTJHKCFZ5T1805249",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/c9659e4641bb.html",
+      "condition": "new",
+      "price": 69995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus2027 NX Plug-in Hybrid Luxury",
+      "vin": "JTJHKCFZ5S1805296",
+      "url": "https://willyml1979-dotcom.github.io/regency-lexus-mirror/new/aa887b6a55dc.html",
+      "condition": "new",
+      "price": 69345.0,
       "price_currency": "CAD"
     },
     {
